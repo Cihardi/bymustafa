@@ -46,12 +46,14 @@
     .header p {
       font-size: 13px;
       color: var(--muted);
-      margin-top: 6px;
+      margin-top: 8px;
+      line-height: 1.45;
     }
     .btn {
       display: flex;
       align-items: center;
       justify-content: center;
+      gap: 10px;
       text-decoration: none;
       background: var(--card);
       color: var(--text);
@@ -67,6 +69,11 @@
       background: var(--accent);
       color: #111;
       border-color: var(--accent);
+    }
+    .icon {
+      width: 19px;
+      height: 19px;
+      flex-shrink: 0;
     }
     .iban-box {
       background: var(--card);
@@ -95,6 +102,10 @@
       user-select: all;
     }
     .copy-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
       background: #232833;
       color: var(--text);
       border: 1px solid var(--border);
@@ -110,33 +121,72 @@
   <main class="wrap">
     <section class="header">
       <h1>BY KUAFÖR MUSTAFA ÖZBEK</h1>
-      <p>İletişim, Randevu ve Hesap Bilgileri</p>
+      <p>İşimiz Hizmet, Gücümüz Sizlersiniz</p>
     </section>
 
-    <a class="btn primary" href="tel:+905367766225">Beni Ara</a>
-    <a class="btn" href="https://wa.me/905367766225" target="_blank" rel="noopener">Whatsapp'tan Yaz</a>
-    <a class="btn" href="https://maps.app.goo.gl/WJ3MXJ7yH5wWbSGt9" target="_blank" rel="noopener">Google 'da Puan Ver</a>
-    <a class="btn" href="https://www.instagram.com/bykuaformustafaozbek?hvrq=ZzA5dnV1cTZmNXFq" target="_blank" rel="noopener">Instagram'da Takip Et</a>
-    <a class="btn" href="https://www.tiktok.com/@kuaformusty0640" target="_blank" rel="noopener">TikTok'ta Takip Et</a>
+    <a class="btn primary" href="tel:+905367766225">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Beni Ara</span>
+    </a>
+
+    <a class="btn" href="https://wa.me/905367766225" target="_blank" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>Whatsapp'tan Yaz</span>
+    </a>
+
+    <a class="btn" href="https://maps.app.goo.gl/WJ3MXJ7yH5wWbSGt9" target="_blank" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      <span>Google 'da Puan Ver</span>
+    </a>
+
+    <a class="btn" href="https://www.instagram.com/bykuaformustafaozbek?hvrq=ZzA5dnV1cTZmNXFq" target="_blank" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+      </svg>
+      <span>Instagram'da Takip Et</span>
+    </a>
+
+    <a class="btn" href="https://www.tiktok.com/@kuaformusty0640" target="_blank" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+      </svg>
+      <span>TikTok'ta Takip Et</span>
+    </a>
 
     <section class="iban-box">
       <div class="iban-label">IBAN Bilgisi</div>
       <div class="iban-holder">Mustafa ÖZBEK</div>
       <div class="iban-code" id="ibanText">TR46 0006 2000 7740 0006 6625 42</div>
-      <button class="copy-btn" id="copyIban" type="button">IBAN Kopyala</button>
+      <button class="copy-btn" id="copyIban" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </svg>
+        <span id="copyLabel">IBAN Kopyala</span>
+      </button>
     </section>
   </main>
 
   <script>
     const btn = document.getElementById("copyIban");
+    const label = document.getElementById("copyLabel");
     const iban = "TR46 0006 2000 7740 0006 6625 42";
     btn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(iban);
-        btn.textContent = "Kopyalandı";
-        setTimeout(() => (btn.textContent = "IBAN Kopyala"), 2000);
+        label.textContent = "Kopyalandı";
+        setTimeout(() => (label.textContent = "IBAN Kopyala"), 2000);
       } catch {
-        btn.textContent = "Kopyalamak için basılı tutun";
+        label.textContent = "Kopyalamak için basılı tutun";
       }
     });
   </script>
